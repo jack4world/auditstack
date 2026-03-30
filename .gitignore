@@ -1,0 +1,20 @@
+# Audit working data (sensitive)
+.auditstack/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Vector index (large, generated)
+_vector_index/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
